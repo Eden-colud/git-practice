@@ -8,3 +8,5 @@ This is my first Git project.
 
 ## Progress
 Day 1: Learning Git
+
+git fetch
